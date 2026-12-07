@@ -1,0 +1,483 @@
+{
+  "top_k": 8,
+  "folds": 8,
+  "data_start": "2023-11-10",
+  "data_end": "2024-04-08",
+  "summary": [
+    {
+      "method": "Recorded volume",
+      "mean_precision_at_k": 0.875,
+      "mean_ticket_share_pct": 53.2
+    },
+    {
+      "method": "Historical PCIS",
+      "mean_precision_at_k": 0.641,
+      "mean_ticket_share_pct": 46.0
+    },
+    {
+      "method": "Blind-spot proxy",
+      "mean_precision_at_k": 0.656,
+      "mean_ticket_share_pct": 45.8
+    }
+  ],
+  "weekly": [
+    {
+      "cutoff": "2024-02-12",
+      "test_end": "2024-02-19",
+      "method": "Recorded volume",
+      "precision_at_k": 1.0,
+      "ticket_share_pct": 55.3,
+      "selected": [
+        "Upparpet",
+        "Shivajinagar",
+        "Malleshwaram",
+        "HAL Old Airport",
+        "City Market",
+        "Vijayanagara",
+        "Rajajinagar",
+        "Kodigehalli"
+      ],
+      "train_records": 195658,
+      "test_records": 13111
+    },
+    {
+      "cutoff": "2024-02-12",
+      "test_end": "2024-02-19",
+      "method": "Historical PCIS",
+      "precision_at_k": 0.625,
+      "ticket_share_pct": 44.1,
+      "selected": [
+        "Malleshwaram",
+        "City Market",
+        "Upparpet",
+        "Shivajinagar",
+        "Jeevanbheemanagar",
+        "HAL Old Airport",
+        "Whitefield",
+        "Mahadevapura"
+      ],
+      "train_records": 195658,
+      "test_records": 13111
+    },
+    {
+      "cutoff": "2024-02-12",
+      "test_end": "2024-02-19",
+      "method": "Blind-spot proxy",
+      "precision_at_k": 0.75,
+      "ticket_share_pct": 45.2,
+      "selected": [
+        "Upparpet",
+        "City Market",
+        "Malleshwaram",
+        "Jeevanbheemanagar",
+        "Vijayanagara",
+        "Rajajinagar",
+        "Shivajinagar",
+        "K.R. Pura"
+      ],
+      "train_records": 195658,
+      "test_records": 13111
+    },
+    {
+      "cutoff": "2024-02-19",
+      "test_end": "2024-02-26",
+      "method": "Recorded volume",
+      "precision_at_k": 0.875,
+      "ticket_share_pct": 50.7,
+      "selected": [
+        "Upparpet",
+        "Shivajinagar",
+        "Malleshwaram",
+        "HAL Old Airport",
+        "City Market",
+        "Vijayanagara",
+        "Rajajinagar",
+        "Kodigehalli"
+      ],
+      "train_records": 208769,
+      "test_records": 13303
+    },
+    {
+      "cutoff": "2024-02-19",
+      "test_end": "2024-02-26",
+      "method": "Historical PCIS",
+      "precision_at_k": 0.75,
+      "ticket_share_pct": 47.6,
+      "selected": [
+        "Malleshwaram",
+        "City Market",
+        "Upparpet",
+        "Shivajinagar",
+        "HAL Old Airport",
+        "Jeevanbheemanagar",
+        "Vijayanagara",
+        "Mahadevapura"
+      ],
+      "train_records": 208769,
+      "test_records": 13303
+    },
+    {
+      "cutoff": "2024-02-19",
+      "test_end": "2024-02-26",
+      "method": "Blind-spot proxy",
+      "precision_at_k": 0.625,
+      "ticket_share_pct": 39.2,
+      "selected": [
+        "Upparpet",
+        "City Market",
+        "Malleshwaram",
+        "Jeevanbheemanagar",
+        "Vijayanagara",
+        "Rajajinagar",
+        "K.R. Pura",
+        "Shivajinagar"
+      ],
+      "train_records": 208769,
+      "test_records": 13303
+    },
+    {
+      "cutoff": "2024-02-26",
+      "test_end": "2024-03-04",
+      "method": "Recorded volume",
+      "precision_at_k": 0.875,
+      "ticket_share_pct": 53.0,
+      "selected": [
+        "Upparpet",
+        "Shivajinagar",
+        "Malleshwaram",
+        "HAL Old Airport",
+        "City Market",
+        "Vijayanagara",
+        "Rajajinagar",
+        "Kodigehalli"
+      ],
+      "train_records": 222072,
+      "test_records": 12499
+    },
+    {
+      "cutoff": "2024-02-26",
+      "test_end": "2024-03-04",
+      "method": "Historical PCIS",
+      "precision_at_k": 0.625,
+      "ticket_share_pct": 46.0,
+      "selected": [
+        "Malleshwaram",
+        "Upparpet",
+        "City Market",
+        "HAL Old Airport",
+        "Shivajinagar",
+        "Jeevanbheemanagar",
+        "Mahadevapura",
+        "Jayanagara"
+      ],
+      "train_records": 222072,
+      "test_records": 12499
+    },
+    {
+      "cutoff": "2024-02-26",
+      "test_end": "2024-03-04",
+      "method": "Blind-spot proxy",
+      "precision_at_k": 0.625,
+      "ticket_share_pct": 45.9,
+      "selected": [
+        "Upparpet",
+        "City Market",
+        "Malleshwaram",
+        "Jeevanbheemanagar",
+        "Vijayanagara",
+        "Rajajinagar",
+        "K.R. Pura",
+        "Shivajinagar"
+      ],
+      "train_records": 222072,
+      "test_records": 12499
+    },
+    {
+      "cutoff": "2024-03-04",
+      "test_end": "2024-03-11",
+      "method": "Recorded volume",
+      "precision_at_k": 0.875,
+      "ticket_share_pct": 53.1,
+      "selected": [
+        "Upparpet",
+        "Shivajinagar",
+        "Malleshwaram",
+        "HAL Old Airport",
+        "City Market",
+        "Vijayanagara",
+        "Rajajinagar",
+        "Kodigehalli"
+      ],
+      "train_records": 234571,
+      "test_records": 12656
+    },
+    {
+      "cutoff": "2024-03-04",
+      "test_end": "2024-03-11",
+      "method": "Historical PCIS",
+      "precision_at_k": 0.625,
+      "ticket_share_pct": 50.9,
+      "selected": [
+        "Malleshwaram",
+        "Upparpet",
+        "City Market",
+        "Whitefield",
+        "Shivajinagar",
+        "Jeevanbheemanagar",
+        "HAL Old Airport",
+        "Mahadevapura"
+      ],
+      "train_records": 234571,
+      "test_records": 12656
+    },
+    {
+      "cutoff": "2024-03-04",
+      "test_end": "2024-03-11",
+      "method": "Blind-spot proxy",
+      "precision_at_k": 0.75,
+      "ticket_share_pct": 50.4,
+      "selected": [
+        "Upparpet",
+        "City Market",
+        "Malleshwaram",
+        "Jeevanbheemanagar",
+        "Vijayanagara",
+        "K.R. Pura",
+        "Rajajinagar",
+        "Shivajinagar"
+      ],
+      "train_records": 234571,
+      "test_records": 12656
+    },
+    {
+      "cutoff": "2024-03-11",
+      "test_end": "2024-03-18",
+      "method": "Recorded volume",
+      "precision_at_k": 0.875,
+      "ticket_share_pct": 53.8,
+      "selected": [
+        "Upparpet",
+        "Shivajinagar",
+        "Malleshwaram",
+        "HAL Old Airport",
+        "City Market",
+        "Vijayanagara",
+        "Rajajinagar",
+        "Kodigehalli"
+      ],
+      "train_records": 247227,
+      "test_records": 13032
+    },
+    {
+      "cutoff": "2024-03-11",
+      "test_end": "2024-03-18",
+      "method": "Historical PCIS",
+      "precision_at_k": 0.625,
+      "ticket_share_pct": 43.8,
+      "selected": [
+        "Malleshwaram",
+        "Upparpet",
+        "Whitefield",
+        "City Market",
+        "Jeevanbheemanagar",
+        "Shivajinagar",
+        "Jayanagara",
+        "HAL Old Airport"
+      ],
+      "train_records": 247227,
+      "test_records": 13032
+    },
+    {
+      "cutoff": "2024-03-11",
+      "test_end": "2024-03-18",
+      "method": "Blind-spot proxy",
+      "precision_at_k": 0.625,
+      "ticket_share_pct": 42.0,
+      "selected": [
+        "Upparpet",
+        "City Market",
+        "Malleshwaram",
+        "Jeevanbheemanagar",
+        "Vijayanagara",
+        "K.R. Pura",
+        "Rajajinagar",
+        "Shivajinagar"
+      ],
+      "train_records": 247227,
+      "test_records": 13032
+    },
+    {
+      "cutoff": "2024-03-18",
+      "test_end": "2024-03-25",
+      "method": "Recorded volume",
+      "precision_at_k": 0.875,
+      "ticket_share_pct": 48.7,
+      "selected": [
+        "Upparpet",
+        "Shivajinagar",
+        "HAL Old Airport",
+        "Malleshwaram",
+        "City Market",
+        "Vijayanagara",
+        "Rajajinagar",
+        "Kodigehalli"
+      ],
+      "train_records": 260259,
+      "test_records": 10697
+    },
+    {
+      "cutoff": "2024-03-18",
+      "test_end": "2024-03-25",
+      "method": "Historical PCIS",
+      "precision_at_k": 0.625,
+      "ticket_share_pct": 39.1,
+      "selected": [
+        "Malleshwaram",
+        "Upparpet",
+        "Whitefield",
+        "City Market",
+        "Jayanagara",
+        "Shivajinagar",
+        "Jeevanbheemanagar",
+        "HAL Old Airport"
+      ],
+      "train_records": 260259,
+      "test_records": 10697
+    },
+    {
+      "cutoff": "2024-03-18",
+      "test_end": "2024-03-25",
+      "method": "Blind-spot proxy",
+      "precision_at_k": 0.625,
+      "ticket_share_pct": 41.5,
+      "selected": [
+        "Upparpet",
+        "City Market",
+        "Malleshwaram",
+        "Jeevanbheemanagar",
+        "K.R. Pura",
+        "Vijayanagara",
+        "Rajajinagar",
+        "Shivajinagar"
+      ],
+      "train_records": 260259,
+      "test_records": 10697
+    },
+    {
+      "cutoff": "2024-03-25",
+      "test_end": "2024-04-01",
+      "method": "Recorded volume",
+      "precision_at_k": 0.875,
+      "ticket_share_pct": 54.6,
+      "selected": [
+        "Upparpet",
+        "Shivajinagar",
+        "HAL Old Airport",
+        "Malleshwaram",
+        "City Market",
+        "Vijayanagara",
+        "Kodigehalli",
+        "Rajajinagar"
+      ],
+      "train_records": 270956,
+      "test_records": 13746
+    },
+    {
+      "cutoff": "2024-03-25",
+      "test_end": "2024-04-01",
+      "method": "Historical PCIS",
+      "precision_at_k": 0.625,
+      "ticket_share_pct": 50.3,
+      "selected": [
+        "Upparpet",
+        "Malleshwaram",
+        "Whitefield",
+        "City Market",
+        "Shivajinagar",
+        "Jeevanbheemanagar",
+        "HAL Old Airport",
+        "Mahadevapura"
+      ],
+      "train_records": 270956,
+      "test_records": 13746
+    },
+    {
+      "cutoff": "2024-03-25",
+      "test_end": "2024-04-01",
+      "method": "Blind-spot proxy",
+      "precision_at_k": 0.625,
+      "ticket_share_pct": 50.0,
+      "selected": [
+        "Upparpet",
+        "City Market",
+        "Malleshwaram",
+        "Jeevanbheemanagar",
+        "K.R. Pura",
+        "Vijayanagara",
+        "Rajajinagar",
+        "Shivajinagar"
+      ],
+      "train_records": 270956,
+      "test_records": 13746
+    },
+    {
+      "cutoff": "2024-04-01",
+      "test_end": "2024-04-08",
+      "method": "Recorded volume",
+      "precision_at_k": 0.75,
+      "ticket_share_pct": 56.6,
+      "selected": [
+        "Upparpet",
+        "Shivajinagar",
+        "Malleshwaram",
+        "HAL Old Airport",
+        "City Market",
+        "Vijayanagara",
+        "Rajajinagar",
+        "Kodigehalli"
+      ],
+      "train_records": 284702,
+      "test_records": 13743
+    },
+    {
+      "cutoff": "2024-04-01",
+      "test_end": "2024-04-08",
+      "method": "Historical PCIS",
+      "precision_at_k": 0.625,
+      "ticket_share_pct": 46.5,
+      "selected": [
+        "Malleshwaram",
+        "Upparpet",
+        "City Market",
+        "Shivajinagar",
+        "Whitefield",
+        "Jeevanbheemanagar",
+        "Jayanagara",
+        "Mahadevapura"
+      ],
+      "train_records": 284702,
+      "test_records": 13743
+    },
+    {
+      "cutoff": "2024-04-01",
+      "test_end": "2024-04-08",
+      "method": "Blind-spot proxy",
+      "precision_at_k": 0.625,
+      "ticket_share_pct": 52.2,
+      "selected": [
+        "Upparpet",
+        "City Market",
+        "Malleshwaram",
+        "Jeevanbheemanagar",
+        "K.R. Pura",
+        "Vijayanagara",
+        "Rajajinagar",
+        "Shivajinagar"
+      ],
+      "train_records": 284702,
+      "test_records": 13743
+    }
+  ],
+  "outcome": "Next 7 days of recorded tickets, not true violations or congestion",
+  "replay_note": "Scores are reconstructed from pre-cutoff records. The blind-spot replay uses ticket-hour activity as an exposure proxy because historical device IDs are not in the committed clean artifact; it is not an exact replay of the production blind-spot score."
+}

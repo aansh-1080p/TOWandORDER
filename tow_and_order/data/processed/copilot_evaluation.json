@@ -1,0 +1,69 @@
+{
+  "cases": 10,
+  "passed": 10,
+  "intent_accuracy": 1.0,
+  "top_result_matches_artifact": true,
+  "details": [
+    {
+      "question": "Show the top 10 illegal parking zones",
+      "expected": "top_zones",
+      "actual": "top_zones",
+      "passed": true
+    },
+    {
+      "question": "Which is the highest congestion hotspot?",
+      "expected": "highest_congestion",
+      "actual": "highest_congestion",
+      "passed": true
+    },
+    {
+      "question": "Where should we deploy this evening?",
+      "expected": "where_to_deploy",
+      "actual": "where_to_deploy",
+      "passed": true
+    },
+    {
+      "question": "Where should we deploy in the evening blind spot?",
+      "expected": "blind_spot_deploy",
+      "actual": "blind_spot_deploy",
+      "passed": true
+    },
+    {
+      "question": "Explain the evening enforcement blind spot",
+      "expected": "blind_spot",
+      "actual": "blind_spot",
+      "passed": true
+    },
+    {
+      "question": "What happens if we increase enforcement by 20%?",
+      "expected": "impact_if",
+      "actual": "impact_if",
+      "passed": true
+    },
+    {
+      "question": "Show chronic offenders near Shivajinagar",
+      "expected": "offenders_near",
+      "actual": "offenders_near",
+      "passed": true
+    },
+    {
+      "question": "How many violations in KR Market Junction?",
+      "expected": "lookup_zone",
+      "actual": "lookup_zone",
+      "passed": true
+    },
+    {
+      "question": "Give me a city overview",
+      "expected": "overview",
+      "actual": "overview",
+      "passed": true
+    },
+    {
+      "question": "Show the 3rd highest impact junction",
+      "expected": "rank_at",
+      "actual": "rank_at",
+      "passed": true
+    }
+  ],
+  "scope": "Curated deterministic routing and one artifact-value check; not a general AI accuracy estimate."
+}
